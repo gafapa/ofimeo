@@ -209,7 +209,7 @@ Each dictionary is served as a separate data file next to its license (dictionar
 | @grpc/proto-loader | 0.8.1 | Apache-2.0 | https://github.com/grpc/grpc-node |
 | @iconify/types | 2.0.0 | MIT | https://github.com/iconify/iconify |
 | @iconify/utils | 3.1.7 | MIT | https://github.com/iconify/iconify |
-| @isaacs/nonrecursive-glob-match | 1.0.3 | BlueOak-1.0.0 | — |
+| @isaacs/nonrecursive-glob-match | 1.1.0 | BlueOak-1.0.0 | — |
 | @js-sdsl/ordered-map | 4.4.2 | MIT | https://github.com/js-sdsl/js-sdsl |
 | @maxgraph/core | 0.25.1 | Apache-2.0 | https://github.com/maxGraph/maxGraph |
 | @mcp-b/global | 6.0.3 | MIT | https://github.com/WebMCP-org/npm-packages |
@@ -472,7 +472,7 @@ Each dictionary is served as a separate data file next to its license (dictionar
 | crc-32 | 1.2.2 | Apache-2.0 | https://github.com/SheetJS/js-crc32 |
 | crc32-stream | 4.0.3 | MIT | https://github.com/archiverjs/node-crc32-stream |
 | cross-env | 7.0.3 | MIT | https://github.com/kentcdodds/cross-env |
-| cross-spawn | 7.0.6 | MIT | git@github.com:moxystudio/node-cross-spawn |
+| cross-spawn | 7.1.2 | MIT | git@github.com:moxystudio/node-cross-spawn |
 | csstype | 3.2.3 | MIT | https://github.com/frenic/csstype |
 | cytoscape | 3.34.3 | MIT | https://github.com/cytoscape/cytoscape.js |
 | cytoscape-cose-bilkent | 4.1.0 | MIT | https://github.com/cytoscape/cytoscape.js-cose-bilkent |
@@ -534,7 +534,7 @@ Each dictionary is served as a separate data file next to its license (dictionar
 | dictionary-gl | 3.0.0 | GPL-3.0 | https://github.com/wooorm/dictionaries/tree/main/dictionaries/gl |
 | dijkstrajs | 1.0.3 | MIT | https://github.com/tcort/dijkstrajs |
 | docx | 9.15.1 | MIT | https://github.com/dolanmiu/docx |
-| dompurify | 3.4.17 | (MPL-2.0 OR Apache-2.0) | https://github.com/cure53/DOMPurify |
+| dompurify | 3.5.1 | (MPL-2.0 OR Apache-2.0) | https://github.com/cure53/DOMPurify |
 | duplexer2 | 0.1.4 | BSD-3-Clause | https://github.com/deoxxa/duplexer2 |
 | echarts | 6.1.0 | Apache-2.0 | https://github.com/apache/echarts |
 | emoji-regex | 8.0.0 | MIT | https://github.com/mathiasbynens/emoji-regex |
@@ -555,7 +555,7 @@ Each dictionary is served as a separate data file next to its license (dictionar
 | fuzzy | 0.1.3 | MIT | https://github.com/mattyork/fuzzy |
 | get-caller-file | 2.0.5 | ISC | https://github.com/stefanpenner/get-caller-file |
 | get-nonce | 1.0.1 | MIT | git@github.com:theKashey/get-nonce |
-| glob | 14.0.2 | BlueOak-1.0.0 | git@github.com:isaacs/node-glob |
+| glob | 14.0.9 | BlueOak-1.0.0 | git@github.com:isaacs/node-glob |
 | glur | 1.1.2 | MIT | https://github.com/nodeca/glur |
 | graceful-fs | 4.2.11 | ISC | https://github.com/isaacs/node-graceful-fs |
 | hachure-fill | 0.5.2 | MIT | https://github.com/pshihn/hachure-fill |
@@ -617,7 +617,7 @@ Each dictionary is served as a separate data file next to its license (dictionar
 | marked | 18.1.3 | MIT | https://github.com/markedjs/marked |
 | mathlive | 0.111.4 | MIT | https://github.com/arnog/mathlive |
 | mermaid | 11.17.2 | MIT | https://github.com/mermaid-js/mermaid |
-| minimatch | 11.0.1 | BlueOak-1.0.0 | git@github.com:isaacs/minimatch |
+| minimatch | 11.0.13 | BlueOak-1.0.0 | ssh://git@github.com/isaacs/minimatch |
 | minipass | 7.1.3 | BlueOak-1.0.0 | https://github.com/isaacs/minipass |
 | multimath | 2.0.0 | MIT | https://github.com/nodeca/multimath |
 | n-gram | 2.0.2 | MIT | https://github.com/words/n-gram |
@@ -1134,7 +1134,7 @@ The following 306 packages are licensed under the MIT License with the standard 
 - cose-base 2.2.0: Copyright (c) 2019 - present, iVis@Bilkent.
 - crc32-stream 4.0.3: Copyright (c) 2014 Chris Talkington, contributors.
 - cross-env 7.0.3: Copyright (c) 2017 Kent C. Dodds
-- cross-spawn 7.0.6: Copyright (c) 2018 Made With MOXY Lda \<hello@moxy.studio\>
+- cross-spawn 7.1.2: Copyright (c) 2018 Made With MOXY Lda \<hello@moxy.studio\>
 - csstype 3.2.3: Copyright (c) 2017-2018 Fredrik Nicol
 - cytoscape-cose-bilkent 4.1.0: Copyright (c) 2016-2018, The Cytoscape Consortium.
 - cytoscape-fcose 2.2.0: Copyright (c) 2018 - present, iVis-at-Bilkent.
@@ -1667,9 +1667,9 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ````
 
-### @isaacs/nonrecursive-glob-match 1.0.3 and 3 more
+### @isaacs/nonrecursive-glob-match 1.1.0 and 3 more
 
-Applies to: @isaacs/nonrecursive-glob-match 1.0.3 (LICENSE.md), lru-cache 11.5.3 (LICENSE.md), minipass 7.1.3 (LICENSE.md), path-scurry 3.0.0 (LICENSE.md)
+Applies to: @isaacs/nonrecursive-glob-match 1.1.0 (LICENSE.md), lru-cache 11.5.3 (LICENSE.md), minipass 7.1.3 (LICENSE.md), path-scurry 3.0.0 (LICENSE.md)
 
 ````text
 # Blue Oak Model License
@@ -5478,9 +5478,9 @@ THE SOFTWARE.
 ```
 ````
 
-### dompurify 3.4.17
+### dompurify 3.5.1
 
-Applies to: dompurify 3.4.17 (LICENSE-MPL)
+Applies to: dompurify 3.5.1 (LICENSE-MPL)
 
 ````text
 Mozilla Public License Version 2.0
@@ -6563,9 +6563,9 @@ OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHE
  ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### glob 14.0.2
+### glob 14.0.9
 
-Applies to: glob 14.0.2 (LICENSE.md)
+Applies to: glob 14.0.9 (LICENSE.md)
 
 ````text
 All packages under `src/` are licensed according to the terms in
@@ -7955,9 +7955,9 @@ Redistribution and use in source and binary forms, with or without modification,
 This software is provided by the copyright holders and contributors “as is” and any express or implied warranties, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose are disclaimed. In no event shall the copyright owner or contributors be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this software, even if advised of the possibility of such damage.
 ````
 
-### minimatch 11.0.1
+### minimatch 11.0.13
 
-Applies to: minimatch 11.0.1 (LICENSE.md)
+Applies to: minimatch 11.0.13 (LICENSE.md)
 
 ````text
 # Blue Oak Model License

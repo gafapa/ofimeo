@@ -101,7 +101,7 @@
     "vite-plugin-pwa": "2.0.0",
     "workbox-build": "7.4.1",
     "workbox-window": "7.4.1",
-    "ws": "8.22.1"
+    "ws": "8.23.2"
   },
   "overrides": {
     "deepmerge": "$deepmerge",
@@ -126,12 +126,12 @@
       "unzipper": "0.12.5"
     },
     "@modelcontextprotocol/server": "2.3.0",
-    "minimatch": "11.0.1",
+    "minimatch": "11.0.13",
     "workbox-build": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     },
     "archiver-utils": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     },
     "ejs": {
       "jake": "13.0.3"
